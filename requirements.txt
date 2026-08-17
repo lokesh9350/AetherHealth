@@ -1,0 +1,12 @@
+Flask
+Flask-CORS
+python-dotenv
+PyJWT
+bcrypt
+requests
+pandas
+numpy
+scipy
+scikit-learn==1.7.2
+joblib
+gunicorn
